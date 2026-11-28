@@ -1,6 +1,6 @@
 // 1. CONFIGURACAO: substitua pelos dados publicos do seu projeto Supabase.
-const SUPABASE_URL = "COLE_AQUI_A_URL_DO_PROJETO";
-const SUPABASE_ANON_KEY = "COLE_AQUI_A_CHAVE_PUBLICA";
+const SUPABASE_URL = "https://zvdbblwdewrpzgzbnoqj.supabase.co/rest/v1/";
+const SUPABASE_ANON_KEY = "sb_publishable_b8uo85CTHyodin3A5YWwlg_FGrQsH6g";
 
 if (!window.supabase) {
   alert("Não foi possível carregar o Supabase. Verifique sua conexão com a internet.");
