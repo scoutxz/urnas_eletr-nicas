@@ -1,5 +1,5 @@
 // 1. CONFIGURACAO: substitua pelos dados publicos do seu projeto Supabase.
-const SUPABASE_URL = "https://zvdbblwdewrpzgzbnoqj.supabase.co/rest/v1/";
+const SUPABASE_URL = "https://zvdbblwdewrpzgzbnoqj.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_b8uo85CTHyodin3A5YWwlg_FGrQsH6g";
 
 if (!window.supabase) {
